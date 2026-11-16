@@ -1,0 +1,3347 @@
+{
+  "users": [
+    {
+      "_id": "u11111111111111111111111",
+      "fullName": "Arjun Kumar",
+      "email": "arjun@example.com",
+      "phone": "9876543210",
+      "password": "$2a$10$sQsoiArJGra1vnA1iqaVK.A8UWKUQvloy9jTanFYAeJvd/pNT70T6",
+      "roles": [
+        "Customer",
+        "Renter"
+      ],
+      "profilePhoto": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=120&q=80",
+      "isVerified": true,
+      "kycStatus": "Approved",
+      "trustScore": 920,
+      "walletBalance": 4500,
+      "escrowBalance": 0,
+      "createdAt": "2026-01-10T00:00:00.000Z",
+      "emergencyContacts": [
+        {
+          "name": "Rajesh Kumar",
+          "phone": "9876543211",
+          "relation": "Father"
+        }
+      ],
+      "deviceBanned": false,
+      "lastActive": "2026-05-22T19:13:38.738Z"
+    },
+    {
+      "_id": "u22222222222222222222222",
+      "fullName": "Priya Sharma",
+      "email": "priya@example.com",
+      "phone": "9123456789",
+      "password": "$2a$10$sQsoiArJGra1vnA1iqaVK.A8UWKUQvloy9jTanFYAeJvd/pNT70T6",
+      "roles": [
+        "Customer",
+        "Renter"
+      ],
+      "profilePhoto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80",
+      "isVerified": true,
+      "kycStatus": "Approved",
+      "trustScore": 880,
+      "walletBalance": 2000,
+      "escrowBalance": 0,
+      "createdAt": "2026-02-15T00:00:00.000Z",
+      "emergencyContacts": [
+        {
+          "name": "Anil Sharma",
+          "phone": "9123456780",
+          "relation": "Brother"
+        }
+      ],
+      "deviceBanned": false,
+      "lastActive": "2026-05-22T20:09:10.760Z"
+    },
+    {
+      "_id": "u33333333333333333333333",
+      "fullName": "Vikram Singh",
+      "email": "vikram@example.com",
+      "phone": "9000000001",
+      "password": "$2a$10$sQsoiArJGra1vnA1iqaVK.A8UWKUQvloy9jTanFYAeJvd/pNT70T6",
+      "roles": [
+        "Customer"
+      ],
+      "profilePhoto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80",
+      "isVerified": false,
+      "kycStatus": "Pending",
+      "trustScore": 600,
+      "walletBalance": 0,
+      "escrowBalance": 0,
+      "createdAt": "2026-05-01T00:00:00.000Z",
+      "emergencyContacts": [],
+      "deviceBanned": false,
+      "lastActive": "2026-05-22T18:45:46.362Z"
+    },
+    {
+      "_id": "admin1111111111111111111",
+      "fullName": "RentAnything Admin",
+      "email": "admin@rentanything.com",
+      "phone": "9999999999",
+      "password": "$2a$10$sQsoiArJGra1vnA1iqaVK.A8UWKUQvloy9jTanFYAeJvd/pNT70T6",
+      "roles": [
+        "Customer",
+        "Renter"
+      ],
+      "profilePhoto": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=120&q=80",
+      "isVerified": true,
+      "kycStatus": "Approved",
+      "trustScore": 1000,
+      "walletBalance": 0,
+      "escrowBalance": 0,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "emergencyContacts": [],
+      "deviceBanned": false,
+      "lastActive": "2026-05-22T18:45:46.362Z"
+    },
+    {
+      "_id": "5fe82d97ad73a7518f1eebab",
+      "fullName": "Arjun Kumar",
+      "email": "arjun@example.com",
+      "phone": "9876543210",
+      "roles": [
+        "Customer",
+        "Renter"
+      ],
+      "profilePhoto": "https://api.dicebear.com/7.x/bottts/svg?seed=Arjun",
+      "isVerified": true,
+      "kycStatus": "Approved",
+      "trustScore": 920,
+      "walletBalance": 4500,
+      "escrowBalance": 0,
+      "createdAt": "2025-01-10T00:00:00.000Z",
+      "deviceBanned": false
+    },
+    {
+      "_id": "7081e736c23c4f0196eaaf5b",
+      "fullName": "Priya Sharma",
+      "email": "priya@example.com",
+      "phone": "9123456789",
+      "roles": [
+        "Customer",
+        "Renter"
+      ],
+      "profilePhoto": "https://api.dicebear.com/7.x/bottts/svg?seed=Priya",
+      "isVerified": true,
+      "kycStatus": "Approved",
+      "trustScore": 880,
+      "walletBalance": 2000,
+      "escrowBalance": 0,
+      "createdAt": "2025-02-15T00:00:00.000Z",
+      "deviceBanned": false
+    },
+    {
+      "_id": "ca2fbd91a4ee9f4c6fae1f3e",
+      "fullName": "Vikram Singh",
+      "email": "vikram@example.com",
+      "phone": "9000000001",
+      "roles": [
+        "Customer",
+        "Renter"
+      ],
+      "profilePhoto": "https://api.dicebear.com/7.x/bottts/svg?seed=Vikram",
+      "isVerified": true,
+      "kycStatus": "Approved",
+      "trustScore": 950,
+      "walletBalance": 12000,
+      "escrowBalance": 0,
+      "createdAt": "2024-11-01T00:00:00.000Z",
+      "deviceBanned": false
+    },
+    {
+      "_id": "f0038f13bf263ca98db5fd94",
+      "fullName": "Kavya Reddy",
+      "email": "kavya@example.com",
+      "phone": "9000000002",
+      "roles": [
+        "Customer",
+        "Renter"
+      ],
+      "profilePhoto": "https://api.dicebear.com/7.x/bottts/svg?seed=Kavya",
+      "isVerified": true,
+      "kycStatus": "Approved",
+      "trustScore": 910,
+      "walletBalance": 8000,
+      "escrowBalance": 0,
+      "createdAt": "2024-12-05T00:00:00.000Z",
+      "deviceBanned": false
+    },
+    {
+      "_id": "8792fcba5263d1b461be7492",
+      "fullName": "Sanjay Gupta",
+      "email": "sanjay@example.com",
+      "phone": "9000000003",
+      "roles": [
+        "Customer",
+        "Renter"
+      ],
+      "profilePhoto": "https://api.dicebear.com/7.x/bottts/svg?seed=Sanjay",
+      "isVerified": true,
+      "kycStatus": "Approved",
+      "trustScore": 860,
+      "walletBalance": 1500,
+      "escrowBalance": 0,
+      "createdAt": "2025-03-20T00:00:00.000Z",
+      "deviceBanned": false
+    }
+  ],
+  "kycDocuments": [],
+  "products": [
+    {
+      "_id": "p11111111111111111111111",
+      "title": "Sony PlayStation 5 (DualSense Bundle)",
+      "description": "PlayStation 5 Disc Edition with 2 DualSense controllers, FIFA 25, and Marvel's Spider-Man 2. Perfect condition, continuous video verification verified by AI.",
+      "category": "Gaming",
+      "pricePerHour": 50,
+      "pricePerDay": 400,
+      "depositAmount": 5000,
+      "images": [
+        "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=600&q=80",
+        "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=600&q=80"
+      ],
+      "verificationVideo": "https://assets.mixkit.co/videos/preview/mixkit-gaming-console-controller-close-up-40348-large.mp4",
+      "verificationCode": "RXP491",
+      "serialNumber": "PS5-83749204-B",
+      "conditionScore": 96,
+      "fraudRiskScore": 4,
+      "ownerId": "u11111111111111111111111",
+      "location": {
+        "address": "Palazzo Apartments, Adyar, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0067,
+          "longitude": 80.2578
+        }
+      },
+      "availability": {
+        "startDate": "2026-05-01T00:00:00.000Z",
+        "endDate": "2026-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-10T00:00:00.000Z"
+    },
+    {
+      "_id": "p22222222222222222222222",
+      "title": "DJI Mavic Air 2 Fly More Combo",
+      "description": "Ultra-sharp 4K/60fps video, 34-min max flight time, HDR, FocusTrack. Includes 3 batteries, charger, and carrying bag. Invoices and serial numbers registered.",
+      "category": "Camera & Creator Gear",
+      "pricePerHour": 150,
+      "pricePerDay": 1200,
+      "depositAmount": 15000,
+      "images": [
+        "https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80",
+        "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80"
+      ],
+      "verificationVideo": "https://assets.mixkit.co/videos/preview/mixkit-drone-flying-over-forest-42409-large.mp4",
+      "verificationCode": "DRN729",
+      "serialNumber": "DJI-MA2-98317392",
+      "conditionScore": 92,
+      "fraudRiskScore": 7,
+      "ownerId": "u22222222222222222222222",
+      "location": {
+        "address": "Eldams Road, Alwarpet, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0333,
+          "longitude": 80.25
+        }
+      },
+      "availability": {
+        "startDate": "2026-05-01T00:00:00.000Z",
+        "endDate": "2026-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-12T00:00:00.000Z"
+    },
+    {
+      "_id": "p33333333333333333333333",
+      "title": "Canon EOS R5 Mirrorless Camera",
+      "description": "Professional mirrorless camera with 45MP resolution, 8K video support. Body only. Rental contract and live video handshake verification required before pickup.",
+      "category": "Camera & Creator Gear",
+      "pricePerHour": 250,
+      "pricePerDay": 2000,
+      "depositAmount": 25000,
+      "images": [
+        "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80"
+      ],
+      "verificationVideo": "",
+      "verificationCode": "CAM813",
+      "serialNumber": "CAN-R5-8837190",
+      "conditionScore": 98,
+      "fraudRiskScore": 3,
+      "ownerId": "u11111111111111111111111",
+      "location": {
+        "address": "Besant Nagar Beach, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0003,
+          "longitude": 80.2684
+        }
+      },
+      "availability": {
+        "startDate": "2026-05-01T00:00:00.000Z",
+        "endDate": "2026-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-14T00:00:00.000Z"
+    },
+    {
+      "_id": "p44444444444444444444444",
+      "title": "Decathlon Riverside 120 Cycle",
+      "description": "Versatile hybrid bicycle, medium frame size, suitable for heights 5'4\" to 5'9\". Includes front basket, bell, and lock. Excellent for city riding and college daily commute.",
+      "category": "Vehicles",
+      "pricePerHour": 20,
+      "pricePerDay": 120,
+      "depositAmount": 1500,
+      "images": [
+        "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=600&q=80"
+      ],
+      "verificationVideo": "",
+      "verificationCode": "CYC091",
+      "serialNumber": "DEC-RIV-028491",
+      "conditionScore": 88,
+      "fraudRiskScore": 5,
+      "ownerId": "u22222222222222222222222",
+      "location": {
+        "address": "IIT Madras Campus, Guindy, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9915,
+          "longitude": 80.2336
+        }
+      },
+      "availability": {
+        "startDate": "2026-05-01T00:00:00.000Z",
+        "endDate": "2026-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-15T00:00:00.000Z"
+    },
+    {
+      "_id": "p55555555555555555555555",
+      "title": "MacBook Pro 16\" (M3 Max, 36GB, 1TB)",
+      "description": "Ultimate creator machine for coding, 3D rendering, and heavy video editing. Strict Aadhaar + PAN government verification required. Fully secure escrow protected.",
+      "category": "Electronics",
+      "pricePerHour": 400,
+      "pricePerDay": 3000,
+      "depositAmount": 40000,
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+      ],
+      "verificationVideo": "",
+      "verificationCode": "MAC309",
+      "serialNumber": "APL-M3M-7389201",
+      "conditionScore": 99,
+      "fraudRiskScore": 2,
+      "ownerId": "u11111111111111111111111",
+      "location": {
+        "address": "Tidel Park, Tharamani, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9894,
+          "longitude": 80.2483
+        }
+      },
+      "availability": {
+        "startDate": "2026-05-01T00:00:00.000Z",
+        "endDate": "2026-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-16T00:00:00.000Z"
+    },
+    {
+      "_id": "812f9c397a9121b1770a1965",
+      "title": "MacBook Pro M2",
+      "description": "Apple MacBook Pro M2 with 16GB RAM and 512GB SSD. Perfect condition.",
+      "category": "Electronics",
+      "pricePerHour": 120,
+      "pricePerDay": 1200,
+      "depositAmount": 10000,
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 94,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Palazzo Apartments, Adyar, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0067,
+          "longitude": 80.2578
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-07T11:46:34.633Z",
+      "ratingsCount": 5,
+      "averageRating": 4.3,
+      "isInsured": true
+    },
+    {
+      "_id": "5a113f3b986e2b816f40ca0f",
+      "title": "Dell XPS 13 Laptop",
+      "description": "Sleek and powerful Dell XPS 13. Ideal for programming and office work.",
+      "category": "Electronics",
+      "pricePerHour": 90,
+      "pricePerDay": 900,
+      "depositAmount": 7000,
+      "images": [
+        "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 92,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Eldams Road, Alwarpet, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0333,
+          "longitude": 80.25
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-14T22:44:09.437Z",
+      "ratingsCount": 3,
+      "averageRating": 4.2,
+      "isInsured": true
+    },
+    {
+      "_id": "2c68b53b37acfba13c440935",
+      "title": "iPad Pro 12.9\"",
+      "description": "iPad Pro 12.9-inch with Apple Pencil 2. Great for digital art and notes.",
+      "category": "Electronics",
+      "pricePerHour": 70,
+      "pricePerDay": 700,
+      "depositAmount": 5000,
+      "images": [
+        "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 86,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "Besant Nagar Beach, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0003,
+          "longitude": 80.2684
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-16T05:27:40.126Z",
+      "ratingsCount": 21,
+      "averageRating": 5,
+      "isInsured": true
+    },
+    {
+      "_id": "1e90c6da37b10b68319d5279",
+      "title": "Samsung Galaxy Tab S9",
+      "description": "Flagship Android tablet with S-Pen included. Pristine condition.",
+      "category": "Electronics",
+      "pricePerHour": 60,
+      "pricePerDay": 600,
+      "depositAmount": 4500,
+      "images": [
+        "https://images.unsplash.com/photo-1589739900266-43b2843f4c12?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 94,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "IIT Madras Campus, Guindy, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9915,
+          "longitude": 80.2336
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-05T02:50:46.866Z",
+      "ratingsCount": 18,
+      "averageRating": 3.7,
+      "isInsured": true
+    },
+    {
+      "_id": "9fdeddd5e40e64dec5bade21",
+      "title": "MacBook Air M1",
+      "description": "Super light MacBook Air M1, 8GB RAM, 256GB SSD. Long battery life.",
+      "category": "Electronics",
+      "pricePerHour": 80,
+      "pricePerDay": 800,
+      "depositAmount": 6000,
+      "images": [
+        "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 91,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "Tidel Park, Tharamani, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9894,
+          "longitude": 80.2483
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-02T07:22:15.363Z",
+      "ratingsCount": 16,
+      "averageRating": 4.7,
+      "isInsured": true
+    },
+    {
+      "_id": "e6518c24f96e5b86e5d844c5",
+      "title": "PlayStation 5",
+      "description": "Sony PS5 with 2 DualSense controllers. Lots of pre-installed games.",
+      "category": "Gaming",
+      "pricePerHour": 100,
+      "pricePerDay": 850,
+      "depositAmount": 6000,
+      "images": [
+        "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 88,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Anna Nagar Tower, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.085,
+          "longitude": 80.2101
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-21T02:20:07.048Z",
+      "ratingsCount": 17,
+      "averageRating": 3.9,
+      "isInsured": true
+    },
+    {
+      "_id": "376224e1d46de73c7f842cb1",
+      "title": "Xbox Series X",
+      "description": "Microsoft Xbox Series X with Game Pass Ultimate access.",
+      "category": "Gaming",
+      "pricePerHour": 90,
+      "pricePerDay": 800,
+      "depositAmount": 5500,
+      "images": [
+        "https://images.unsplash.com/photo-1621259182978-fbf93132d53d?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 87,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Nungambakkam High Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0604,
+          "longitude": 80.2496
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-17T05:25:07.482Z",
+      "ratingsCount": 17,
+      "averageRating": 4.2,
+      "isInsured": true
+    },
+    {
+      "_id": "96625ad767f1af73524ee940",
+      "title": "VR Gaming Kit (Meta Quest 3)",
+      "description": "Meta Quest 3 VR Headset. Fully wireless VR experience. Sanitized after every use.",
+      "category": "Gaming",
+      "pricePerHour": 120,
+      "pricePerDay": 1000,
+      "depositAmount": 7000,
+      "images": [
+        "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 94,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "OMR IT Expressway, Sholinganallur, Chennai",
+        "coordinates": {
+          "latitude": 12.901,
+          "longitude": 80.2279
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-14T13:33:17.285Z",
+      "ratingsCount": 17,
+      "averageRating": 4.6,
+      "isInsured": true
+    },
+    {
+      "_id": "bc3c2704fbd5424f78167139",
+      "title": "Nintendo Switch OLED",
+      "description": "Nintendo Switch OLED model with Mario Kart 8 and Smash Bros.",
+      "category": "Gaming",
+      "pricePerHour": 60,
+      "pricePerDay": 500,
+      "depositAmount": 4000,
+      "images": [
+        "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 93,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "Velachery Main Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9754,
+          "longitude": 80.2206
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-06T18:23:05.638Z",
+      "ratingsCount": 10,
+      "averageRating": 4.4,
+      "isInsured": true
+    },
+    {
+      "_id": "3fbf3c8bc61ccf9eb2f4c389",
+      "title": "Logitech G923 Racing Wheel",
+      "description": "Force feedback racing wheel for PS5 and PC. Complete kit.",
+      "category": "Gaming",
+      "pricePerHour": 80,
+      "pricePerDay": 650,
+      "depositAmount": 4500,
+      "images": [
+        "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 87,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "ECR Toll Plaza, Akkarai, Chennai",
+        "coordinates": {
+          "latitude": 12.879,
+          "longitude": 80.2458
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-26T13:58:55.130Z",
+      "ratingsCount": 12,
+      "averageRating": 4,
+      "isInsured": true
+    },
+    {
+      "_id": "91259e790830589b2ab0f46d",
+      "title": "Canon DSLR Camera (EOS 5D Mark IV)",
+      "description": "Professional DSLR camera. Body only. Perfect for weddings and events.",
+      "category": "Camera & Creator Gear",
+      "pricePerHour": 150,
+      "pricePerDay": 1400,
+      "depositAmount": 12000,
+      "images": [
+        "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 99,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Palazzo Apartments, Adyar, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0067,
+          "longitude": 80.2578
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-29T03:05:08.452Z",
+      "ratingsCount": 13,
+      "averageRating": 4.3,
+      "isInsured": true
+    },
+    {
+      "_id": "03338921760217b757bfd468",
+      "title": "Sony A7III Mirrorless Camera",
+      "description": "Full-frame mirrorless camera. Excellent low-light performance. Includes 28-70mm lens.",
+      "category": "Camera & Creator Gear",
+      "pricePerHour": 180,
+      "pricePerDay": 1700,
+      "depositAmount": 15000,
+      "images": [
+        "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 89,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Eldams Road, Alwarpet, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0333,
+          "longitude": 80.25
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-05T09:05:51.872Z",
+      "ratingsCount": 15,
+      "averageRating": 3.6,
+      "isInsured": true
+    },
+    {
+      "_id": "6440832e11ed3fb0bc07fd8a",
+      "title": "DJI Mavic Air 2 Drone",
+      "description": "4K Drone with Fly More Combo. Registration required for flying.",
+      "category": "Camera & Creator Gear",
+      "pricePerHour": 250,
+      "pricePerDay": 2500,
+      "depositAmount": 20000,
+      "images": [
+        "https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 96,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "Besant Nagar Beach, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0003,
+          "longitude": 80.2684
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-16T01:18:01.137Z",
+      "ratingsCount": 4,
+      "averageRating": 4.2,
+      "isInsured": true
+    },
+    {
+      "_id": "2d3ddb98adc12464cf4cde73",
+      "title": "GoPro HERO 11 Black",
+      "description": "Action camera with 5.3K video. Waterproof and rugged.",
+      "category": "Camera & Creator Gear",
+      "pricePerHour": 60,
+      "pricePerDay": 550,
+      "depositAmount": 4000,
+      "images": [
+        "https://images.unsplash.com/photo-1564466809058-bf4114d55352?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 98,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "IIT Madras Campus, Guindy, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9915,
+          "longitude": 80.2336
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-28T15:52:26.871Z",
+      "ratingsCount": 19,
+      "averageRating": 3.9,
+      "isInsured": true
+    },
+    {
+      "_id": "998297f7ec86ae2e630a2f49",
+      "title": "Rode Wireless GO II",
+      "description": "Compact wireless microphone system. Dual channel for interviews.",
+      "category": "Camera & Creator Gear",
+      "pricePerHour": 50,
+      "pricePerDay": 400,
+      "depositAmount": 3000,
+      "images": [
+        "https://images.unsplash.com/photo-1590845947698-8924d7409b56?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 92,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "Tidel Park, Tharamani, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9894,
+          "longitude": 80.2483
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-14T04:33:16.975Z",
+      "ratingsCount": 4,
+      "averageRating": 3.9,
+      "isInsured": true
+    },
+    {
+      "_id": "ee794723c97ec804f9eb189f",
+      "title": "JBL PartyBox 310",
+      "description": "Massive portable party speaker with lights and 240W sound.",
+      "category": "Event & Party",
+      "pricePerHour": 80,
+      "pricePerDay": 700,
+      "depositAmount": 4000,
+      "images": [
+        "https://images.unsplash.com/photo-1545127398-14699f92334b?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 88,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Anna Nagar Tower, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.085,
+          "longitude": 80.2101
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-11T00:54:58.809Z",
+      "ratingsCount": 20,
+      "averageRating": 4.5,
+      "isInsured": true
+    },
+    {
+      "_id": "1675baadcdfab7d3bd16963b",
+      "title": "Epson HD Projector",
+      "description": "1080p Home Theater Projector. Great for movie nights.",
+      "category": "Event & Party",
+      "pricePerHour": 100,
+      "pricePerDay": 900,
+      "depositAmount": 5000,
+      "images": [
+        "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 94,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Nungambakkam High Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0604,
+          "longitude": 80.2496
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-20T01:39:10.742Z",
+      "ratingsCount": 4,
+      "averageRating": 4.8,
+      "isInsured": true
+    },
+    {
+      "_id": "9f4cb815c5b69a293ec736b5",
+      "title": "Smoke Machine & Lasers",
+      "description": "400W fog machine with RGB lasers for house parties.",
+      "category": "Event & Party",
+      "pricePerHour": 60,
+      "pricePerDay": 500,
+      "depositAmount": 2500,
+      "images": [
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 86,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "OMR IT Expressway, Sholinganallur, Chennai",
+        "coordinates": {
+          "latitude": 12.901,
+          "longitude": 80.2279
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-01-28T12:08:21.587Z",
+      "ratingsCount": 7,
+      "averageRating": 4.5,
+      "isInsured": true
+    },
+    {
+      "_id": "c611062cb8f7b3326d072ceb",
+      "title": "Instax Mini Polaroid Camera",
+      "description": "Instant camera for parties. (Film rolls not included).",
+      "category": "Event & Party",
+      "pricePerHour": 30,
+      "pricePerDay": 250,
+      "depositAmount": 1000,
+      "images": [
+        "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 96,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "Velachery Main Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9754,
+          "longitude": 80.2206
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-16T15:28:33.643Z",
+      "ratingsCount": 8,
+      "averageRating": 4.6,
+      "isInsured": true
+    },
+    {
+      "_id": "cbc789fbbb705e7f6f1c3cb9",
+      "title": "Karaoke Mic System",
+      "description": "Dual wireless microphones with receiver. Simply plug into any speaker.",
+      "category": "Event & Party",
+      "pricePerHour": 40,
+      "pricePerDay": 350,
+      "depositAmount": 1500,
+      "images": [
+        "https://images.unsplash.com/photo-1516280440502-a2707205db85?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 89,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "ECR Toll Plaza, Akkarai, Chennai",
+        "coordinates": {
+          "latitude": 12.879,
+          "longitude": 80.2458
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-26T10:55:41.435Z",
+      "ratingsCount": 6,
+      "averageRating": 3.6,
+      "isInsured": true
+    },
+    {
+      "_id": "2b3c588b9a0828afec02595f",
+      "title": "Decathlon Mountain Bike",
+      "description": "Rockrider ST100. Smooth 21-speed gears, great for trails.",
+      "category": "Vehicles",
+      "pricePerHour": 60,
+      "pricePerDay": 500,
+      "depositAmount": 3000,
+      "images": [
+        "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 89,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Palazzo Apartments, Adyar, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0067,
+          "longitude": 80.2578
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-17T00:23:06.669Z",
+      "ratingsCount": 20,
+      "averageRating": 4.5,
+      "isInsured": true
+    },
+    {
+      "_id": "53ca519971ad7b95070268c8",
+      "title": "Ola S1 Pro Electric Scooter",
+      "description": "Fast and silent electric scooter. Fully charged delivers 130km range.",
+      "category": "Vehicles",
+      "pricePerHour": 120,
+      "pricePerDay": 1100,
+      "depositAmount": 8000,
+      "images": [
+        "https://images.unsplash.com/photo-1504505086580-03fa4a34bba4?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 85,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Eldams Road, Alwarpet, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0333,
+          "longitude": 80.25
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-25T09:25:03.570Z",
+      "ratingsCount": 15,
+      "averageRating": 4.7,
+      "isInsured": true
+    },
+    {
+      "_id": "de6fdebe89d1405455ed286e",
+      "title": "Honda Activa 6G",
+      "description": "Reliable city scooter. Clean and well maintained.",
+      "category": "Vehicles",
+      "pricePerHour": 80,
+      "pricePerDay": 700,
+      "depositAmount": 5000,
+      "images": [
+        "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 96,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "Besant Nagar Beach, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0003,
+          "longitude": 80.2684
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-17T20:00:18.149Z",
+      "ratingsCount": 8,
+      "averageRating": 4.4,
+      "isInsured": true
+    },
+    {
+      "_id": "9c120081278d48156a69f100",
+      "title": "Royal Enfield Classic 350",
+      "description": "Iconic cruiser bike. Perfect for ECR road trips.",
+      "category": "Vehicles",
+      "pricePerHour": 150,
+      "pricePerDay": 1300,
+      "depositAmount": 10000,
+      "images": [
+        "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 94,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "IIT Madras Campus, Guindy, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9915,
+          "longitude": 80.2336
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-29T15:01:47.176Z",
+      "ratingsCount": 7,
+      "averageRating": 4.7,
+      "isInsured": true
+    },
+    {
+      "_id": "8abc70261258d30082c64683",
+      "title": "Hybrid City Bicycle",
+      "description": "Lightweight city commuter bike with basket and lock.",
+      "category": "Vehicles",
+      "pricePerHour": 40,
+      "pricePerDay": 300,
+      "depositAmount": 2000,
+      "images": [
+        "https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 96,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "Tidel Park, Tharamani, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9894,
+          "longitude": 80.2483
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-22T12:45:44.290Z",
+      "ratingsCount": 21,
+      "averageRating": 4.6,
+      "isInsured": true
+    },
+    {
+      "_id": "473e3d176b181aac2742d841",
+      "title": "Casio Scientific Calculator",
+      "description": "fx-991EX ClassWiz. Non-programmable, approved for exams.",
+      "category": "Student Essentials",
+      "pricePerHour": 20,
+      "pricePerDay": 120,
+      "depositAmount": 500,
+      "images": [
+        "https://images.unsplash.com/photo-1587145820266-a5951ee6f620?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 93,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Anna Nagar Tower, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.085,
+          "longitude": 80.2101
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-03T02:03:30.794Z",
+      "ratingsCount": 15,
+      "averageRating": 4.9,
+      "isInsured": true
+    },
+    {
+      "_id": "d6ca002b049144ba009f0a0e",
+      "title": "Anker Mini Projector",
+      "description": "Nebula Capsule. Pocket sized, great for dorm rooms.",
+      "category": "Student Essentials",
+      "pricePerHour": 70,
+      "pricePerDay": 600,
+      "depositAmount": 3000,
+      "images": [
+        "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 99,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Nungambakkam High Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0604,
+          "longitude": 80.2496
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-01-31T13:50:03.766Z",
+      "ratingsCount": 6,
+      "averageRating": 4.7,
+      "isInsured": true
+    },
+    {
+      "_id": "7dae8af92345b61e1510fc5b",
+      "title": "Kindle Paperwhite",
+      "description": "E-reader for studying and reading without eye strain.",
+      "category": "Student Essentials",
+      "pricePerHour": 30,
+      "pricePerDay": 200,
+      "depositAmount": 2000,
+      "images": [
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 99,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "OMR IT Expressway, Sholinganallur, Chennai",
+        "coordinates": {
+          "latitude": 12.901,
+          "longitude": 80.2279
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-24T15:53:41.976Z",
+      "ratingsCount": 9,
+      "averageRating": 3.7,
+      "isInsured": true
+    },
+    {
+      "_id": "1bd22104985b968f64d4fad6",
+      "title": "Drafting Table & Kit",
+      "description": "A2 size drafting board with mini drafter.",
+      "category": "Student Essentials",
+      "pricePerHour": 25,
+      "pricePerDay": 150,
+      "depositAmount": 800,
+      "images": [
+        "https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 85,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "Velachery Main Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9754,
+          "longitude": 80.2206
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-11T00:46:55.613Z",
+      "ratingsCount": 3,
+      "averageRating": 4.2,
+      "isInsured": true
+    },
+    {
+      "_id": "a9cf47f4c1f72bb9dda1caff",
+      "title": "Noise Cancelling Headphones (Sony)",
+      "description": "WH-1000XM4. Block out dorm noise completely.",
+      "category": "Student Essentials",
+      "pricePerHour": 50,
+      "pricePerDay": 450,
+      "depositAmount": 3500,
+      "images": [
+        "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 97,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "ECR Toll Plaza, Akkarai, Chennai",
+        "coordinates": {
+          "latitude": 12.879,
+          "longitude": 80.2458
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-06T08:30:52.575Z",
+      "ratingsCount": 20,
+      "averageRating": 3.6,
+      "isInsured": true
+    },
+    {
+      "_id": "49fa478c54e51bd659cbf90b",
+      "title": "Motorized Treadmill",
+      "description": "Foldable treadmill for home workouts. Goes up to 14 km/h.",
+      "category": "Fitness Equipment",
+      "pricePerHour": 100,
+      "pricePerDay": 900,
+      "depositAmount": 6000,
+      "images": [
+        "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 91,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Palazzo Apartments, Adyar, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0067,
+          "longitude": 80.2578
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-20T15:29:47.970Z",
+      "ratingsCount": 6,
+      "averageRating": 4.5,
+      "isInsured": true
+    },
+    {
+      "_id": "6303434fe300f5d25e2e5c0f",
+      "title": "Adjustable Dumbbell Set",
+      "description": "Bowflex SelectTech style. 2.5kg to 24kg per dumbbell.",
+      "category": "Fitness Equipment",
+      "pricePerHour": 40,
+      "pricePerDay": 250,
+      "depositAmount": 1000,
+      "images": [
+        "https://images.unsplash.com/photo-1586401100295-7a8096fd231a?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 93,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Eldams Road, Alwarpet, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0333,
+          "longitude": 80.25
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-26T03:22:59.504Z",
+      "ratingsCount": 6,
+      "averageRating": 4.2,
+      "isInsured": true
+    },
+    {
+      "_id": "87920aa536546881b9ef83ce",
+      "title": "Spinning Bike",
+      "description": "Indoor cycling bike with heavy flywheel.",
+      "category": "Fitness Equipment",
+      "pricePerHour": 80,
+      "pricePerDay": 600,
+      "depositAmount": 4000,
+      "images": [
+        "https://images.unsplash.com/photo-1594882645126-14020914d58d?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 98,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "Besant Nagar Beach, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0003,
+          "longitude": 80.2684
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-04T17:39:47.917Z",
+      "ratingsCount": 8,
+      "averageRating": 4.2,
+      "isInsured": true
+    },
+    {
+      "_id": "055dfb47ec7ba35459c19258",
+      "title": "Kettlebell Set (8kg, 16kg, 24kg)",
+      "description": "Cast iron kettlebells for functional fitness.",
+      "category": "Fitness Equipment",
+      "pricePerHour": 30,
+      "pricePerDay": 200,
+      "depositAmount": 1500,
+      "images": [
+        "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 90,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "IIT Madras Campus, Guindy, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9915,
+          "longitude": 80.2336
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-05T20:48:50.563Z",
+      "ratingsCount": 20,
+      "averageRating": 4.2,
+      "isInsured": true
+    },
+    {
+      "_id": "f12be6c0e4b28bd8f6d76924",
+      "title": "Yoga & Resistance Bundle",
+      "description": "Includes thick mat, foam roller, and 5 resistance bands.",
+      "category": "Fitness Equipment",
+      "pricePerHour": 20,
+      "pricePerDay": 150,
+      "depositAmount": 500,
+      "images": [
+        "https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 96,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "Tidel Park, Tharamani, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9894,
+          "longitude": 80.2483
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-05T15:24:00.947Z",
+      "ratingsCount": 15,
+      "averageRating": 3.9,
+      "isInsured": true
+    },
+    {
+      "_id": "db7afe92ec4fd34456a2ac95",
+      "title": "Yamaha Acoustic Guitar",
+      "description": "F310 acoustic guitar. Great sound, well tuned. Includes case.",
+      "category": "Musical Instruments",
+      "pricePerHour": 50,
+      "pricePerDay": 400,
+      "depositAmount": 2000,
+      "images": [
+        "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 93,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Anna Nagar Tower, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.085,
+          "longitude": 80.2101
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-13T14:07:20.410Z",
+      "ratingsCount": 5,
+      "averageRating": 3.8,
+      "isInsured": true
+    },
+    {
+      "_id": "6c39c03e74edc20d0df6953e",
+      "title": "Casio Keyboard Piano",
+      "description": "CT-X700 61-key portable keyboard with stand.",
+      "category": "Musical Instruments",
+      "pricePerHour": 90,
+      "pricePerDay": 800,
+      "depositAmount": 5000,
+      "images": [
+        "https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 92,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Nungambakkam High Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0604,
+          "longitude": 80.2496
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-18T12:20:51.526Z",
+      "ratingsCount": 14,
+      "averageRating": 4.5,
+      "isInsured": true
+    },
+    {
+      "_id": "0050f95ace711405e10d70b3",
+      "title": "Fender Electric Guitar",
+      "description": "Stratocaster with a small 10W practice amp.",
+      "category": "Musical Instruments",
+      "pricePerHour": 100,
+      "pricePerDay": 850,
+      "depositAmount": 6000,
+      "images": [
+        "https://images.unsplash.com/photo-1514649923863-ceaf75b770ab?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 89,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "OMR IT Expressway, Sholinganallur, Chennai",
+        "coordinates": {
+          "latitude": 12.901,
+          "longitude": 80.2279
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-27T01:44:38.701Z",
+      "ratingsCount": 15,
+      "averageRating": 4.4,
+      "isInsured": true
+    },
+    {
+      "_id": "fd7d3f829cec931032790cfd",
+      "title": "Violin 4/4 Size",
+      "description": "Beginner/Intermediate violin with bow and rosin.",
+      "category": "Musical Instruments",
+      "pricePerHour": 40,
+      "pricePerDay": 350,
+      "depositAmount": 2500,
+      "images": [
+        "https://images.unsplash.com/photo-1612225330812-01a9c6b355ec?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 99,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "Velachery Main Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9754,
+          "longitude": 80.2206
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-30T02:28:03.477Z",
+      "ratingsCount": 20,
+      "averageRating": 4.1,
+      "isInsured": true
+    },
+    {
+      "_id": "aa385122eb9bbe8ed00a9b1b",
+      "title": "Roland Electronic Drum Kit",
+      "description": "TD-1K entry level mesh e-drums. Quiet practicing.",
+      "category": "Musical Instruments",
+      "pricePerHour": 120,
+      "pricePerDay": 1000,
+      "depositAmount": 8000,
+      "images": [
+        "https://images.unsplash.com/photo-1543443374-b63bf033878b?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 96,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "ECR Toll Plaza, Akkarai, Chennai",
+        "coordinates": {
+          "latitude": 12.879,
+          "longitude": 80.2458
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-13T22:51:47.853Z",
+      "ratingsCount": 9,
+      "averageRating": 4,
+      "isInsured": true
+    },
+    {
+      "_id": "15105c433dbb6a4135740580",
+      "title": "Dyson Vacuum Cleaner",
+      "description": "V11 Absolute cordless vacuum. Super powerful.",
+      "category": "Home Appliances",
+      "pricePerHour": 40,
+      "pricePerDay": 300,
+      "depositAmount": 1500,
+      "images": [
+        "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 95,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Palazzo Apartments, Adyar, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0067,
+          "longitude": 80.2578
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-01T15:42:45.740Z",
+      "ratingsCount": 20,
+      "averageRating": 4.4,
+      "isInsured": true
+    },
+    {
+      "_id": "6a866537d7ddbffe09a3107a",
+      "title": "Portable AC (1 Ton)",
+      "description": "Standing portable air conditioner. Cools a medium room fast.",
+      "category": "Home Appliances",
+      "pricePerHour": 120,
+      "pricePerDay": 1000,
+      "depositAmount": 7000,
+      "images": [
+        "https://images.unsplash.com/photo-1623880650962-e64e52ec778f?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 98,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Eldams Road, Alwarpet, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0333,
+          "longitude": 80.25
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-23T12:22:18.547Z",
+      "ratingsCount": 6,
+      "averageRating": 3.7,
+      "isInsured": true
+    },
+    {
+      "_id": "4d4c37519a7723fb3a7ea5ef",
+      "title": "Karcher Pressure Washer",
+      "description": "High pressure washer for cars and patios.",
+      "category": "Home Appliances",
+      "pricePerHour": 50,
+      "pricePerDay": 400,
+      "depositAmount": 2500,
+      "images": [
+        "https://images.unsplash.com/photo-1585062544814-c10b777a8298?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 94,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "Besant Nagar Beach, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0003,
+          "longitude": 80.2684
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-18T12:13:00.246Z",
+      "ratingsCount": 19,
+      "averageRating": 4.1,
+      "isInsured": true
+    },
+    {
+      "_id": "8a4b8b7c183b7dfcf494c71a",
+      "title": "Air Purifier (Philips)",
+      "description": "HEPA air purifier for clean indoor air.",
+      "category": "Home Appliances",
+      "pricePerHour": 30,
+      "pricePerDay": 250,
+      "depositAmount": 2000,
+      "images": [
+        "https://images.unsplash.com/photo-1596775619374-27ce6c09b575?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 91,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "IIT Madras Campus, Guindy, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9915,
+          "longitude": 80.2336
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-30T14:02:13.571Z",
+      "ratingsCount": 6,
+      "averageRating": 4,
+      "isInsured": true
+    },
+    {
+      "_id": "e8a489a648da93de6f67e67c",
+      "title": "Garment Steamer",
+      "description": "Standing garment steamer for quick ironing.",
+      "category": "Home Appliances",
+      "pricePerHour": 20,
+      "pricePerDay": 150,
+      "depositAmount": 1000,
+      "images": [
+        "https://images.unsplash.com/photo-1620138965935-430c507a2133?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 88,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "Tidel Park, Tharamani, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9894,
+          "longitude": 80.2483
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-12T00:48:36.044Z",
+      "ratingsCount": 2,
+      "averageRating": 3.5,
+      "isInsured": true
+    },
+    {
+      "_id": "5ce56d1d9b481dc440050aac",
+      "title": "Bosch Drill Machine",
+      "description": "Hammer drill kit with various bits for concrete and wood.",
+      "category": "Tools & Equipment",
+      "pricePerHour": 30,
+      "pricePerDay": 250,
+      "depositAmount": 1000,
+      "images": [
+        "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 96,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Anna Nagar Tower, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.085,
+          "longitude": 80.2101
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-02T16:07:28.769Z",
+      "ratingsCount": 10,
+      "averageRating": 4.7,
+      "isInsured": true
+    },
+    {
+      "_id": "709816a7329b6920e8146cbc",
+      "title": "Professional Toolkit",
+      "description": "150-piece mechanic and DIY toolkit.",
+      "category": "Tools & Equipment",
+      "pricePerHour": 50,
+      "pricePerDay": 350,
+      "depositAmount": 2000,
+      "images": [
+        "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 90,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Nungambakkam High Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0604,
+          "longitude": 80.2496
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-24T01:59:30.195Z",
+      "ratingsCount": 4,
+      "averageRating": 3.9,
+      "isInsured": true
+    },
+    {
+      "_id": "36a1e9fa7841c87a8ae4922c",
+      "title": "Laser Distance Meter",
+      "description": "Digital laser measure up to 50 meters.",
+      "category": "Tools & Equipment",
+      "pricePerHour": 20,
+      "pricePerDay": 150,
+      "depositAmount": 1500,
+      "images": [
+        "https://images.unsplash.com/photo-1582298538104-fe2e74c27f59?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 85,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "OMR IT Expressway, Sholinganallur, Chennai",
+        "coordinates": {
+          "latitude": 12.901,
+          "longitude": 80.2279
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-23T16:59:53.984Z",
+      "ratingsCount": 15,
+      "averageRating": 4.6,
+      "isInsured": true
+    },
+    {
+      "_id": "aec6d7c4db6a2db190ec3f30",
+      "title": "Angle Grinder",
+      "description": "Bosch 4-inch angle grinder for metal and tile cutting.",
+      "category": "Tools & Equipment",
+      "pricePerHour": 40,
+      "pricePerDay": 300,
+      "depositAmount": 1500,
+      "images": [
+        "https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 86,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "Velachery Main Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9754,
+          "longitude": 80.2206
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-05-06T21:49:12.266Z",
+      "ratingsCount": 7,
+      "averageRating": 4.1,
+      "isInsured": true
+    },
+    {
+      "_id": "78c33bf13b2fc60c3b1423c5",
+      "title": "Extension Ladder (12 ft)",
+      "description": "Aluminum folding A-frame ladder.",
+      "category": "Tools & Equipment",
+      "pricePerHour": 30,
+      "pricePerDay": 250,
+      "depositAmount": 2500,
+      "images": [
+        "https://images.unsplash.com/photo-1534080184496-e17ee7b194fb?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 86,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "ECR Toll Plaza, Akkarai, Chennai",
+        "coordinates": {
+          "latitude": 12.879,
+          "longitude": 80.2458
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-10T14:33:03.327Z",
+      "ratingsCount": 18,
+      "averageRating": 4.9,
+      "isInsured": true
+    },
+    {
+      "_id": "beff5973ba2bebce29a54984",
+      "title": "Designer Wedding Lehenga",
+      "description": "Sabyasachi inspired bridal lehenga in red. Dry cleaned after every use.",
+      "category": "Fashion & Luxury",
+      "pricePerHour": 500,
+      "pricePerDay": 4000,
+      "depositAmount": 20000,
+      "images": [
+        "https://images.unsplash.com/photo-1583391733958-d15ce69c8c19?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 98,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Palazzo Apartments, Adyar, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0067,
+          "longitude": 80.2578
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-17T08:31:45.722Z",
+      "ratingsCount": 10,
+      "averageRating": 4.5,
+      "isInsured": true
+    },
+    {
+      "_id": "d781ac9c5fc2c77e2d8429ed",
+      "title": "Men's Tuxedo Suit",
+      "description": "Armani tailored black tuxedo. Perfect for weddings and formal events.",
+      "category": "Fashion & Luxury",
+      "pricePerHour": 200,
+      "pricePerDay": 1500,
+      "depositAmount": 8000,
+      "images": [
+        "https://images.unsplash.com/photo-1594938298596-eb5fd5ceb4b4?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 85,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Eldams Road, Alwarpet, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0333,
+          "longitude": 80.25
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-30T16:42:58.831Z",
+      "ratingsCount": 12,
+      "averageRating": 3.9,
+      "isInsured": true
+    },
+    {
+      "_id": "4ae8cc2d6e25f2701b231726",
+      "title": "Rolex Submariner Watch",
+      "description": "Authentic Rolex Submariner. Strict physical verification required before handover.",
+      "category": "Fashion & Luxury",
+      "pricePerHour": 1000,
+      "pricePerDay": 8000,
+      "depositAmount": 100000,
+      "images": [
+        "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 96,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "Besant Nagar Beach, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0003,
+          "longitude": 80.2684
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-10T14:38:20.857Z",
+      "ratingsCount": 5,
+      "averageRating": 4.8,
+      "isInsured": true
+    },
+    {
+      "_id": "67659368079d1ce127cd142c",
+      "title": "Winter Trekking Jacket",
+      "description": "Columbia insulated winter jacket. Ideal for Himalayan treks.",
+      "category": "Fashion & Luxury",
+      "pricePerHour": 80,
+      "pricePerDay": 500,
+      "depositAmount": 3000,
+      "images": [
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 93,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "IIT Madras Campus, Guindy, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9915,
+          "longitude": 80.2336
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-02T09:39:49.201Z",
+      "ratingsCount": 10,
+      "averageRating": 4.3,
+      "isInsured": true
+    },
+    {
+      "_id": "f152674c45188192d2c7fb11",
+      "title": "Gucci Handbag",
+      "description": "Authentic Gucci Marmont shoulder bag.",
+      "category": "Fashion & Luxury",
+      "pricePerHour": 400,
+      "pricePerDay": 3000,
+      "depositAmount": 25000,
+      "images": [
+        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 94,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "Tidel Park, Tharamani, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9894,
+          "longitude": 80.2483
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-07T20:09:29.359Z",
+      "ratingsCount": 17,
+      "averageRating": 4.6,
+      "isInsured": true
+    },
+    {
+      "_id": "363a41a4952e644a115324a1",
+      "title": "4-Person Camping Tent",
+      "description": "Waterproof dome tent. Easy to set up in 10 minutes.",
+      "category": "Travel & Outdoor",
+      "pricePerHour": 50,
+      "pricePerDay": 400,
+      "depositAmount": 2000,
+      "images": [
+        "https://images.unsplash.com/photo-1504280327382-b333687fb516?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 99,
+      "ownerId": "5fe82d97ad73a7518f1eebab",
+      "location": {
+        "address": "Anna Nagar Tower, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.085,
+          "longitude": 80.2101
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-11T02:27:34.456Z",
+      "ratingsCount": 5,
+      "averageRating": 3.6,
+      "isInsured": true
+    },
+    {
+      "_id": "cc7cb4438708b730fbd9af47",
+      "title": "Trekking Backpack 60L",
+      "description": "Wildcraft rucksack with rain cover.",
+      "category": "Travel & Outdoor",
+      "pricePerHour": 30,
+      "pricePerDay": 200,
+      "depositAmount": 1500,
+      "images": [
+        "https://images.unsplash.com/photo-1553531384-397c80973a0b?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 94,
+      "ownerId": "7081e736c23c4f0196eaaf5b",
+      "location": {
+        "address": "Nungambakkam High Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0604,
+          "longitude": 80.2496
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-02T18:02:15.796Z",
+      "ratingsCount": 18,
+      "averageRating": 4.9,
+      "isInsured": true
+    },
+    {
+      "_id": "cacd2a4532193c4859cb6673",
+      "title": "Camping Sleeping Bag",
+      "description": "Withstands up to -5 degrees Celsius.",
+      "category": "Travel & Outdoor",
+      "pricePerHour": 20,
+      "pricePerDay": 150,
+      "depositAmount": 1000,
+      "images": [
+        "https://images.unsplash.com/photo-1580227221087-4fc06f236f04?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 97,
+      "ownerId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "location": {
+        "address": "OMR IT Expressway, Sholinganallur, Chennai",
+        "coordinates": {
+          "latitude": 12.901,
+          "longitude": 80.2279
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-02-19T00:59:58.906Z",
+      "ratingsCount": 14,
+      "averageRating": 4,
+      "isInsured": true
+    },
+    {
+      "_id": "08f0a9da6512983860c66948",
+      "title": "Portable Gas Stove",
+      "description": "Butane gas stove for outdoor cooking (Gas canister not included).",
+      "category": "Travel & Outdoor",
+      "pricePerHour": 25,
+      "pricePerDay": 150,
+      "depositAmount": 800,
+      "images": [
+        "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 87,
+      "ownerId": "f0038f13bf263ca98db5fd94",
+      "location": {
+        "address": "Velachery Main Road, Chennai, Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9754,
+          "longitude": 80.2206
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-04-04T10:35:22.848Z",
+      "ratingsCount": 19,
+      "averageRating": 3.6,
+      "isInsured": true
+    },
+    {
+      "_id": "8200f3247705f949363e8e9f",
+      "title": "GoPro Hero 10 Kit",
+      "description": "With chest mount and floating handle for adventure trips.",
+      "category": "Travel & Outdoor",
+      "pricePerHour": 70,
+      "pricePerDay": 600,
+      "depositAmount": 5000,
+      "images": [
+        "https://images.unsplash.com/photo-1564466809058-bf4114d55352?auto=format&fit=crop&w=600&q=80"
+      ],
+      "conditionScore": 85,
+      "ownerId": "8792fcba5263d1b461be7492",
+      "location": {
+        "address": "ECR Toll Plaza, Akkarai, Chennai",
+        "coordinates": {
+          "latitude": 12.879,
+          "longitude": 80.2458
+        }
+      },
+      "availability": {
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "endDate": "2030-12-31T00:00:00.000Z",
+        "bookedDates": []
+      },
+      "status": "Approved",
+      "createdAt": "2026-03-13T18:06:41.553Z",
+      "ratingsCount": 14,
+      "averageRating": 3.8,
+      "isInsured": true
+    }
+  ],
+  "bookings": [
+    {
+      "_id": "b11111111111111111111111",
+      "productId": "p11111111111111111111111",
+      "customerId": "u22222222222222222222222",
+      "renterId": "u11111111111111111111111",
+      "startDate": "2026-05-18T00:00:00.000Z",
+      "endDate": "2026-05-20T00:00:00.000Z",
+      "deliveryOption": "Pickup",
+      "totalCost": 800,
+      "depositHeld": 5000,
+      "status": "Completed",
+      "pickupHandover": {
+        "otp": "381940",
+        "qrCode": "qr_handover_381940",
+        "signedAgreement": "arjun_sig_base64",
+        "completedAt": "2026-05-18T10:00:00.000Z"
+      },
+      "returnHandover": {
+        "otp": "882710",
+        "qrCode": "qr_return_882710",
+        "signedAgreement": "priya_return_sig_base64",
+        "completedAt": "2026-05-20T18:00:00.000Z"
+      },
+      "createdAt": "2026-05-17T00:00:00.000Z"
+    },
+    {
+      "_id": "b22222222222222222222222",
+      "productId": "p22222222222222222222222",
+      "customerId": "u11111111111111111111111",
+      "renterId": "u22222222222222222222222",
+      "startDate": "2026-05-22T00:00:00.000Z",
+      "endDate": "2026-05-24T00:00:00.000Z",
+      "deliveryOption": "Pickup",
+      "totalCost": 2400,
+      "depositHeld": 15000,
+      "status": "Paid",
+      "pickupHandover": {
+        "otp": "492019",
+        "qrCode": "qr_handover_492019"
+      },
+      "createdAt": "2026-05-20T00:00:00.000Z"
+    }
+  ],
+  "payments": [],
+  "wallets": [
+    {
+      "userId": "u11111111111111111111111",
+      "availableBalance": 4500,
+      "escrowBalance": 0,
+      "transactions": []
+    },
+    {
+      "userId": "u22222222222222222222222",
+      "availableBalance": 2000,
+      "escrowBalance": 0,
+      "transactions": []
+    },
+    {
+      "userId": "u33333333333333333333333",
+      "availableBalance": 0,
+      "escrowBalance": 0,
+      "transactions": []
+    },
+    {
+      "userId": "5fe82d97ad73a7518f1eebab",
+      "availableBalance": 4500,
+      "escrowBalance": 0,
+      "transactions": []
+    },
+    {
+      "userId": "7081e736c23c4f0196eaaf5b",
+      "availableBalance": 2000,
+      "escrowBalance": 0,
+      "transactions": []
+    },
+    {
+      "userId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "availableBalance": 12000,
+      "escrowBalance": 0,
+      "transactions": []
+    },
+    {
+      "userId": "f0038f13bf263ca98db5fd94",
+      "availableBalance": 8000,
+      "escrowBalance": 0,
+      "transactions": []
+    },
+    {
+      "userId": "8792fcba5263d1b461be7492",
+      "availableBalance": 1500,
+      "escrowBalance": 0,
+      "transactions": []
+    }
+  ],
+  "chats": [
+    {
+      "_id": "chat1111111111111111111111",
+      "bookingId": "b22222222222222222222222",
+      "participants": [
+        "u11111111111111111111111",
+        "u22222222222222222222222"
+      ],
+      "messages": [
+        {
+          "senderId": "u11111111111111111111111",
+          "messageText": "Hi Priya! I just booked your DJI drone. Excited to use it this weekend.",
+          "createdAt": "2026-05-20T14:00:00.000Z"
+        },
+        {
+          "senderId": "u22222222222222222222222",
+          "messageText": "Hey Arjun! Thanks for booking. The drone is fully charged, and batteries are boxed. KYC is verified on both our sides.",
+          "createdAt": "2026-05-20T14:05:00.000Z"
+        },
+        {
+          "senderId": "u11111111111111111111111",
+          "messageText": "Awesome. I'll pick it up around 10 AM on Friday. I'll share the Handover OTP during pickup.",
+          "createdAt": "2026-05-20T14:10:00.000Z"
+        },
+        {
+          "senderId": "u22222222222222222222222",
+          "messageText": "Sounds perfect. See you then! Keep your government ID and OTP handy.",
+          "createdAt": "2026-05-20T14:12:00.000Z"
+        }
+      ],
+      "lastMessageAt": "2026-05-20T14:12:00.000Z"
+    }
+  ],
+  "notifications": [],
+  "fraudReports": [],
+  "disputes": [],
+  "activityLogs": [
+    {
+      "_id": "437575c5c71e0ade1a6d4716",
+      "userId": "admin1111111111111111111",
+      "action": "SystemStart",
+      "details": "Hyperlocal P2P marketplace backend started in local verification mode.",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "System Engine",
+      "severity": "Info",
+      "createdAt": "2026-05-22T18:45:46.363Z"
+    },
+    {
+      "_id": "b3e11b262e68add34810eb7f",
+      "createdAt": "2026-05-22T18:52:33.869Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 200 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "d11399588745bec57e95766e",
+      "createdAt": "2026-05-22T18:52:33.904Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "baaa265e9566d30ce266decd",
+      "createdAt": "2026-05-22T18:59:53.888Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "aa13ce5651f37ef595af4c08",
+      "createdAt": "2026-05-22T18:59:53.942Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "01f56045e6922d3cb6b1f6eb",
+      "createdAt": "2026-05-22T19:00:08.607Z",
+      "userId": "u11111111111111111111111",
+      "action": "Login",
+      "details": "User Arjun Kumar logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "e0a768901d762a879cf5ecd4",
+      "createdAt": "2026-05-22T19:00:08.641Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"arjun@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "8e329412fb8bf54bba89ebd1",
+      "createdAt": "2026-05-22T19:01:58.001Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "e910b5c022de8c7fe7942cd7",
+      "createdAt": "2026-05-22T19:01:58.182Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 200 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "812353f76f1e1ba9df810e49",
+      "createdAt": "2026-05-22T19:01:58.203Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "f86d036064c6ac9517f0b7c4",
+      "createdAt": "2026-05-22T19:05:58.051Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "04ea34c4710cc4d18762a2c2",
+      "createdAt": "2026-05-22T19:05:58.067Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "734a88d0ec23766859a8e0bc",
+      "createdAt": "2026-05-22T19:06:41.101Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "69ba2878f1d7309bf14a3217",
+      "createdAt": "2026-05-22T19:07:36.861Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "7d181e93e4f43c776dbe21a1",
+      "createdAt": "2026-05-22T19:10:03.433Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "6ef208bfcc88e946d93d9010",
+      "createdAt": "2026-05-22T19:10:44.101Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "ed94c886c547f8f65822beec",
+      "createdAt": "2026-05-22T19:11:08.579Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "a045a3431317ed1109172178",
+      "createdAt": "2026-05-22T19:11:58.636Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "6f3ce2fa25538e6ef7f0690f",
+      "createdAt": "2026-05-22T19:12:12.901Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "ea61c3d518d0af62d7a81360",
+      "createdAt": "2026-05-22T19:12:35.682Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "11f566978d4c33c6bf9c7fe9",
+      "createdAt": "2026-05-22T19:13:38.741Z",
+      "userId": "u11111111111111111111111",
+      "action": "Login",
+      "details": "User Arjun Kumar logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "e72156dcf68ff3c093b554bf",
+      "createdAt": "2026-05-22T19:13:38.781Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"arjun@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "467dcd01b91e4242f10bdb05",
+      "createdAt": "2026-05-22T19:15:12.025Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "bc9e212a75ef9af54fd25d27",
+      "createdAt": "2026-05-22T19:15:50.685Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "27b78c197ad0765a80c85cdc",
+      "createdAt": "2026-05-22T19:16:27.645Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "7075e74977d112b1ae95b56e",
+      "createdAt": "2026-05-22T19:23:07.501Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "2e0a04784e7b8be6a5cf6a7c",
+      "createdAt": "2026-05-22T19:23:07.507Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "0545f4263412c2b02cbd74fe",
+      "createdAt": "2026-05-22T19:23:24.524Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "f85d4fd20fac2baee3d6bc28",
+      "createdAt": "2026-05-22T19:23:24.539Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "f13b3b47f1697cf4ce8364b9",
+      "createdAt": "2026-05-22T19:25:40.350Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "9495d905ed5533309b3e1b3f",
+      "createdAt": "2026-05-22T19:25:40.365Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "a113cd2c1492c9c343054ab9",
+      "createdAt": "2026-05-22T19:27:00.677Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "af2265c441dead74d75d4d0f",
+      "createdAt": "2026-05-22T19:29:35.494Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "b66fecad10a2dad1c4bafa7f",
+      "createdAt": "2026-05-22T19:33:15.169Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "20da5b118518f1ea17ac2387",
+      "createdAt": "2026-05-22T19:35:42.530Z",
+      "userId": "u22222222222222222222222",
+      "action": "Login",
+      "details": "User Priya Sharma logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "7616f31a9ee5b3dae8394d49",
+      "createdAt": "2026-05-22T19:35:42.619Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"priya@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "389607e06ac01fa26b7181ca",
+      "createdAt": "2026-05-22T19:36:25.124Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 200 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "4e955fe1da37a76eb743b8e7",
+      "createdAt": "2026-05-22T19:36:25.129Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "a9205be09ff9b0ef8607654f",
+      "createdAt": "2026-05-22T19:43:50.653Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "1df6966252c3abe60b7cf36c",
+      "createdAt": "2026-05-22T19:44:13.464Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "eae327500b22e87fd9fc0fa8",
+      "createdAt": "2026-05-22T19:44:55.525Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "7be6c04f8c3a43541dd33128",
+      "createdAt": "2026-05-22T19:49:44.549Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "974da4115755241c978792cb",
+      "createdAt": "2026-05-22T19:49:44.568Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "3cf656340c1e97f4ffa94fc5",
+      "createdAt": "2026-05-22T19:49:50.032Z",
+      "userId": "u22222222222222222222222",
+      "action": "Login",
+      "details": "User Priya Sharma logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "bfdbce93392a9ed36ff1b4e0",
+      "createdAt": "2026-05-22T19:49:50.079Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"priya@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "e19495dd415ddf6db130da43",
+      "createdAt": "2026-05-22T19:50:31.089Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "152d48181423c0791f2f8ceb",
+      "createdAt": "2026-05-22T19:50:31.096Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "020fdd5741787805767a8fae",
+      "createdAt": "2026-05-22T19:50:37.262Z",
+      "userId": "u22222222222222222222222",
+      "action": "Login",
+      "details": "User Priya Sharma logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "fe296bc9298d71d418777678",
+      "createdAt": "2026-05-22T19:50:37.323Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"priya@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "2ef5c836382d69593c8350bb",
+      "createdAt": "2026-05-22T19:50:37.392Z",
+      "userId": "u22222222222222222222222",
+      "action": "Login",
+      "details": "User Priya Sharma logged in. Fingerprint: unknown",
+      "ipAddress": "::ffff:127.0.0.1",
+      "severity": "Info"
+    },
+    {
+      "_id": "6934335a264e6413f321e924",
+      "createdAt": "2026-05-22T19:50:37.404Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"priya@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::ffff:127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "42148602677da0d26598688a",
+      "createdAt": "2026-05-22T19:52:48.314Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "5db40bda948422408d63248e",
+      "createdAt": "2026-05-22T19:52:48.331Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "4757a86ca43247f4f0b431ba",
+      "createdAt": "2026-05-22T19:52:56.549Z",
+      "userId": "u22222222222222222222222",
+      "action": "Login",
+      "details": "User Priya Sharma logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "33e39acb99d2f8d05154eb7d",
+      "createdAt": "2026-05-22T19:52:56.576Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"priya@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "fb34a97533a15c737745cd96",
+      "createdAt": "2026-05-22T19:53:16.950Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "776e36aae316b05401ea2c35",
+      "createdAt": "2026-05-22T19:53:16.985Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "e0470c2e609d8a2899c2bbe9",
+      "createdAt": "2026-05-22T19:53:22.316Z",
+      "userId": "u22222222222222222222222",
+      "action": "Login",
+      "details": "User Priya Sharma logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "f419ea439508122866da4408",
+      "createdAt": "2026-05-22T19:53:22.366Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"priya@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "74d341999efff43eb9e08d37",
+      "createdAt": "2026-05-22T19:57:59.170Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "d7406eac2851004898e4ab15",
+      "createdAt": "2026-05-22T19:57:59.209Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "a0c946b4ac3b76cbcb2a11fb",
+      "createdAt": "2026-05-22T19:58:10.808Z",
+      "userId": "u22222222222222222222222",
+      "action": "Login",
+      "details": "User Priya Sharma logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "875349693e71da0b68b642da",
+      "createdAt": "2026-05-22T19:58:10.833Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"priya@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "5490b9af03d76b8b55e6cf19",
+      "createdAt": "2026-05-22T19:58:19.913Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "311f1bd1f47d1f47088d33dd",
+      "createdAt": "2026-05-22T19:58:19.931Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "70b95f8b7298c563c7e356fb",
+      "createdAt": "2026-05-22T19:58:25.387Z",
+      "userId": "u22222222222222222222222",
+      "action": "Login",
+      "details": "User Priya Sharma logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "ac97f5a3ce2aaf8c9b177ef7",
+      "createdAt": "2026-05-22T19:58:25.399Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"priya@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "fa50465adfbb9f5e79bf959e",
+      "createdAt": "2026-05-22T19:58:35.578Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "60990a683adc210c7aad63ed",
+      "createdAt": "2026-05-22T19:58:35.593Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "fce16e777898411cb9935b47",
+      "createdAt": "2026-05-22T19:58:43.712Z",
+      "userId": "u22222222222222222222222",
+      "action": "Login",
+      "details": "User Priya Sharma logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "07f377f2254057db7e55297f",
+      "createdAt": "2026-05-22T19:58:43.730Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"priya@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "47152d34983fe699d5baf5bf",
+      "createdAt": "2026-05-22T20:00:39.636Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "d39c29019044eb7a2bcdaa9f",
+      "createdAt": "2026-05-22T20:00:39.650Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "be90225a86fbf5cf2e826c25",
+      "createdAt": "2026-05-22T20:01:19.332Z",
+      "userId": "u22222222222222222222222",
+      "action": "Login",
+      "details": "User Priya Sharma logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "90a8bea909e8827ce11b3d13",
+      "createdAt": "2026-05-22T20:01:19.377Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"priya@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "02d4faab178295e8e3b7e21d",
+      "createdAt": "2026-05-22T20:08:57.564Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "612d0085176940776be58d7e",
+      "createdAt": "2026-05-22T20:08:57.603Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "a3886419ba5e75ff065f4b40",
+      "createdAt": "2026-05-22T20:09:04.584Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "001fa6ebe4c1f765b4600c78",
+      "createdAt": "2026-05-22T20:09:04.601Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "03d0abdc9b67e0d3b37c726e",
+      "createdAt": "2026-05-22T20:09:04.835Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "7f8ce91914cbba54cb8c547b",
+      "createdAt": "2026-05-22T20:09:04.854Z",
+      "userId": "guest",
+      "action": "GET /api/products",
+      "details": "Status: 304 | Body: {}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    },
+    {
+      "_id": "6409b6f8dfcc51c87ac973fc",
+      "createdAt": "2026-05-22T20:09:10.766Z",
+      "userId": "u22222222222222222222222",
+      "action": "Login",
+      "details": "User Priya Sharma logged in. Fingerprint: unknown",
+      "ipAddress": "::1",
+      "severity": "Info"
+    },
+    {
+      "_id": "1f8c66c02309b526c3741163",
+      "createdAt": "2026-05-22T20:09:10.811Z",
+      "userId": "guest",
+      "action": "POST /api/auth/login",
+      "details": "Status: 200 | Body: {\"emailOrPhone\":\"priya@example.com\",\"password\":\"password123\"}",
+      "ipAddress": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+      "severity": "Info"
+    }
+  ],
+  "reviews": [
+    {
+      "_id": "6a0cf3e9af9df795e1665671",
+      "productId": "4d4c37519a7723fb3a7ea5ef",
+      "userId": "7081e736c23c4f0196eaaf5b",
+      "rating": 4,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-13T03:18:44.687Z"
+    },
+    {
+      "_id": "8ce58f4a7e391ec3350d9cd2",
+      "productId": "6a866537d7ddbffe09a3107a",
+      "userId": "f0038f13bf263ca98db5fd94",
+      "rating": 5,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-19T16:44:08.087Z"
+    },
+    {
+      "_id": "f79ca67a34fee2b026222729",
+      "productId": "f152674c45188192d2c7fb11",
+      "userId": "5fe82d97ad73a7518f1eebab",
+      "rating": 5,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-14T06:59:35.110Z"
+    },
+    {
+      "_id": "3a0e116177c93caf0659a104",
+      "productId": "9fdeddd5e40e64dec5bade21",
+      "userId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "rating": 5,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-17T02:50:06.212Z"
+    },
+    {
+      "_id": "3053c3ed59a5b8a738c8cbe1",
+      "productId": "1e90c6da37b10b68319d5279",
+      "userId": "5fe82d97ad73a7518f1eebab",
+      "rating": 5,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-20T18:05:51.360Z"
+    },
+    {
+      "_id": "52efa41bc9309fab05a93265",
+      "productId": "fd7d3f829cec931032790cfd",
+      "userId": "5fe82d97ad73a7518f1eebab",
+      "rating": 5,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-16T13:24:29.604Z"
+    },
+    {
+      "_id": "213c54aa7d09812a9770c4c4",
+      "productId": "a9cf47f4c1f72bb9dda1caff",
+      "userId": "f0038f13bf263ca98db5fd94",
+      "rating": 5,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-13T10:38:35.725Z"
+    },
+    {
+      "_id": "f37d969566adfced8801c3e8",
+      "productId": "e8a489a648da93de6f67e67c",
+      "userId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "rating": 4,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-16T22:32:30.560Z"
+    },
+    {
+      "_id": "d3156717bee76ab40ace60e2",
+      "productId": "cc7cb4438708b730fbd9af47",
+      "userId": "f0038f13bf263ca98db5fd94",
+      "rating": 5,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-16T23:46:23.961Z"
+    },
+    {
+      "_id": "a3e89f1c599f67011e1fbec5",
+      "productId": "473e3d176b181aac2742d841",
+      "userId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "rating": 4,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-13T17:10:30.459Z"
+    },
+    {
+      "_id": "e15fc35dda71ffdf0c94ab26",
+      "productId": "6440832e11ed3fb0bc07fd8a",
+      "userId": "7081e736c23c4f0196eaaf5b",
+      "rating": 4,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-13T13:15:00.924Z"
+    },
+    {
+      "_id": "2bcde79056f7a441ca9ce0e6",
+      "productId": "2c68b53b37acfba13c440935",
+      "userId": "7081e736c23c4f0196eaaf5b",
+      "rating": 4,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-19T23:38:07.248Z"
+    },
+    {
+      "_id": "e3169741e087590dda3c90b2",
+      "productId": "7dae8af92345b61e1510fc5b",
+      "userId": "f0038f13bf263ca98db5fd94",
+      "rating": 4,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-18T16:30:36.654Z"
+    },
+    {
+      "_id": "06fc7e63d82f052ab478dfb5",
+      "productId": "1e90c6da37b10b68319d5279",
+      "userId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "rating": 5,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-14T01:18:28.518Z"
+    },
+    {
+      "_id": "02d7ed5d5fc6eb2e42f202c8",
+      "productId": "055dfb47ec7ba35459c19258",
+      "userId": "5fe82d97ad73a7518f1eebab",
+      "rating": 4,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-19T12:24:19.563Z"
+    },
+    {
+      "_id": "8134947d4872af716da87860",
+      "productId": "8200f3247705f949363e8e9f",
+      "userId": "5fe82d97ad73a7518f1eebab",
+      "rating": 4,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-21T03:37:10.080Z"
+    },
+    {
+      "_id": "4e258fea1f50557b097b7e93",
+      "productId": "f152674c45188192d2c7fb11",
+      "userId": "5fe82d97ad73a7518f1eebab",
+      "rating": 4,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-11T18:52:26.796Z"
+    },
+    {
+      "_id": "cc62758344fcb5168dc816bd",
+      "productId": "998297f7ec86ae2e630a2f49",
+      "userId": "ca2fbd91a4ee9f4c6fae1f3e",
+      "rating": 4,
+      "comment": "Great experience renting this! The item was exactly as described.",
+      "createdAt": "2026-05-15T04:57:19.404Z"
+    }
+  ],
+  "rentalInsurances": [
+    {
+      "_id": "ins_1",
+      "bookingId": "b11111111111111111111111",
+      "policyNumber": "POL-RENT-837492",
+      "coverageAmount": 10000,
+      "premiumAmount": 150,
+      "status": "Expired"
+    }
+  ],
+  "subscriptions": [
+    {
+      "_id": "sub_1",
+      "userId": "u11111111111111111111111",
+      "tier": "Premium",
+      "price": 499,
+      "startDate": "2026-05-01T00:00:00.000Z",
+      "endDate": "2026-06-01T00:00:00.000Z",
+      "benefits": [
+        "Zero Security Deposit",
+        "Free Delivery Proximity",
+        "Double Trust Score Boosts"
+      ],
+      "status": "Active"
+    }
+  ],
+  "smartContractLogs": [
+    {
+      "_id": "sc_1",
+      "bookingId": "b11111111111111111111111",
+      "contractAddress": "0x83749204bf48d82d49ef59ab293e8e203498f39b",
+      "transactionHash": "0x98f828a2b37492c19e3498cfc2837f48e29a3e20d7f48d82db49e29a3c202021",
+      "escrowState": "Released",
+      "blockNumber": 15482928,
+      "timestamp": "2026-05-18T10:00:00.000Z"
+    }
+  ]
+}
